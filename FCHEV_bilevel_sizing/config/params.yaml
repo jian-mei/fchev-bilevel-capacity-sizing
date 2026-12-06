@@ -1,0 +1,197 @@
+meta:
+  version:
+  release:
+  paper_title:
+paths:
+  work_dir:
+  data_root:
+  matlab_exe:
+  cplex_matlab:
+  internal_data_root:
+  internal_delivery_root:
+  r3_clean_root:
+  data:
+    duty_dir:
+    parameter_file_60kw:
+    curve_150kw:
+    demand_parquet:
+  solver_script:
+  results:
+    lower_result_dir:
+    lower_status_dir:
+    lower_miqp_dir:
+    upper_state_dir:
+    upper_cases_dir:
+    upper_results_dir:
+    upper_cache_dir:
+    deliverables_dir:
+study:
+  masses_t: []
+  domain_masses_t: []
+  default_mass_t:
+  reference_price_scenario:
+  default_available_scenarios: []
+service:
+  distance_km:
+  chassis_cost_cny:
+  revenue_cny_per_km:
+  maintenance_cny_per_km:
+prices:
+  scenarios: []
+  values:
+    "2025":
+      h2_cny_per_kg:
+      fc_cny_per_kw:
+      battery_cny_per_kwh:
+    "2030":
+      h2_cny_per_kg:
+      fc_cny_per_kw:
+      battery_cny_per_kwh:
+battery:
+  cells_per_string:
+  cell_nominal_v:
+  cell_capacity_ah:
+  cell_power_max_w:
+  cell_current_max_a:
+  origin_current_p10_a_per_w:
+  origin_current_p01:
+  origin_current_p00:
+  soc_min:
+  soc_max:
+  soc_initial:
+  soc_terminal:
+  np:
+    default:
+    step:
+    bounds:
+      24: []
+      30: []
+      36: []
+      42: []
+    v5_candidates:
+      24: []
+      30: []
+      36: []
+      42: []
+stack:
+  ratings_kw: []
+  profiles:
+    "60":
+      power_nodes_kw: []
+      min_on_kw:
+      low_load_kw:
+      high_load_kw:
+      ramp_kw_per_s:
+    "150":
+      power_nodes_kw: []
+      min_on_kw:
+      low_load_kw:
+      high_load_kw:
+      ramp_kw_per_s:
+  configurations:
+    FC60x1: []
+    FC60x2: []
+    FC60x3: []
+    FC60x4: []
+    FC60x5: []
+    FC60x6: []
+    FC60x7: []
+    FC150x1: []
+    FC150x1_FC60x1: []
+capacity_domain:
+  peak_power_kw:
+    24:
+    30:
+    36:
+    42:
+  max_total_stacks:
+  expected_points_m30:
+  legal_archs: []
+  arch_order: []
+  arch_types:
+    arch0_1: []
+    arch1_0: []
+    arch0_2: []
+    arch1_1: []
+    arch2_0: []
+    arch0_3: []
+    arch1_2: []
+    arch2_1: []
+    arch3_0: []
+    arch0_4: []
+    arch1_3: []
+    arch2_2: []
+    arch3_1: []
+    arch4_0: []
+degradation:
+  pei:
+    load_per_fraction_percent:
+    start_percent:
+    low_load_per_hour_percent:
+    high_load_per_hour_percent:
+  battery:
+    slope_per_a:
+    intercept:
+  eol_soh_loss:
+  fc_life_scale:
+accounting:
+  include_hydrogen:
+  initial_battery_soh:
+  soh_scale:
+  fc_replacement_basis:
+  battery_replacement_basis:
+  system_replacement_cost_cny:
+solver:
+  engine:
+  lower:
+    branch:
+    block_seconds:
+    time_limit_s:
+    threads:
+    mip_gap:
+    emphasis_numerical:
+    mip_display:
+    random_seed:
+    cache_identity_version:
+    task_semantics:
+    v5_screen_block_seconds:
+    v5_screen_time_limit_s:
+  stages:
+    lc_pilot:
+      threads:
+      time_limit_s:
+      mip_gap:
+      mip_emphasis:
+      start_policy:
+      trips_scope:
+    lc_full_2025:
+      threads:
+      time_limit_s:
+      mip_gap:
+      mip_emphasis:
+      start_policy:
+      trips_scope:
+    lc_full_2030:
+      threads:
+      time_limit_s:
+      mip_gap:
+      mip_emphasis:
+      start_policy:
+      trips_scope:
+  upper:
+    build_workers:
+    matlab_workers:
+    threads_per_process:
+    chunk_size:
+    time_limit_s:
+    mip_gap:
+    pso_position_lower: []
+    pso_position_upper: []
+    pso_restart_sigma: []
+    pso_inertia_start:
+    pso_inertia_end:
+    pso_acceleration:
+    pso_velocity_fraction:
+  warm_start:
+    enabled:
+    maximum_violation:

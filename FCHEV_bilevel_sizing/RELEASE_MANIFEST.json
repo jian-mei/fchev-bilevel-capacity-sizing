@@ -1,0 +1,150 @@
+{
+  "n_files": 36,
+  "total_bytes": 915661,
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 70
+    },
+    {
+      "path": "code\\__init__.py",
+      "bytes": 197
+    },
+    {
+      "path": "code\\lower\\__init__.py",
+      "bytes": 425
+    },
+    {
+      "path": "code\\lower\\algorithm_common.py",
+      "bytes": 24175
+    },
+    {
+      "path": "code\\lower\\build_full_trip_miqp.py",
+      "bytes": 48161
+    },
+    {
+      "path": "code\\lower\\solve_mixed_miqp_gap_native.m",
+      "bytes": 4651
+    },
+    {
+      "path": "code\\lower\\v5_capacity_miqp.py",
+      "bytes": 19720
+    },
+    {
+      "path": "code\\README.md",
+      "bytes": 11853
+    },
+    {
+      "path": "code\\upper\\__init__.py",
+      "bytes": 785
+    },
+    {
+      "path": "code\\upper\\build_capacity_deliverables.py",
+      "bytes": 83617
+    },
+    {
+      "path": "code\\upper\\capacity_domain.py",
+      "bytes": 4838
+    },
+    {
+      "path": "code\\upper\\lifecycle_econ.py",
+      "bytes": 15023
+    },
+    {
+      "path": "code\\upper\\lifecycle_solve.py",
+      "bytes": 6854
+    },
+    {
+      "path": "code\\upper\\run_case.py",
+      "bytes": 6762
+    },
+    {
+      "path": "code\\upper\\system_life_framework.py",
+      "bytes": 47527
+    },
+    {
+      "path": "code\\upper\\system_life_objective.py",
+      "bytes": 26297
+    },
+    {
+      "path": "code\\upper\\verify_independent_f.py",
+      "bytes": 34140
+    },
+    {
+      "path": "config\\load_params.py",
+      "bytes": 26252
+    },
+    {
+      "path": "config\\params.yaml",
+      "bytes": 3624
+    },
+    {
+      "path": "data\\component_models\\matlab_MIQP\\code\\0227.mat",
+      "bytes": 39285
+    },
+    {
+      "path": "data\\component_models\\stack150\\model\\st150vb_hydrogen_curve.csv",
+      "bytes": 199816
+    },
+    {
+      "path": "data\\representative_duty\\DATA_MANIFEST.json",
+      "bytes": 2614
+    },
+    {
+      "path": "data\\representative_duty\\README.md",
+      "bytes": 2495
+    },
+    {
+      "path": "data\\representative_duty\\representative_duty_24t.csv",
+      "bytes": 4081
+    },
+    {
+      "path": "data\\representative_duty\\representative_duty_30t.csv",
+      "bytes": 3766
+    },
+    {
+      "path": "data\\representative_duty\\representative_duty_36t.csv",
+      "bytes": 3083
+    },
+    {
+      "path": "data\\representative_duty\\traces_24t.npz",
+      "bytes": 105660
+    },
+    {
+      "path": "data\\representative_duty\\traces_30t.npz",
+      "bytes": 93488
+    },
+    {
+      "path": "data\\representative_duty\\traces_36t.npz",
+      "bytes": 80815
+    },
+    {
+      "path": "PROVENANCE.md",
+      "bytes": 2704
+    },
+    {
+      "path": "README.md",
+      "bytes": 5050
+    },
+    {
+      "path": "RELEASE_MANIFEST.json",
+      "bytes": 3220
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 48
+    },
+    {
+      "path": "scripts\\check_data.py",
+      "bytes": 2011
+    },
+    {
+      "path": "scripts\\check_params.py",
+      "bytes": 1102
+    },
+    {
+      "path": "scripts\\export_solver_context.py",
+      "bytes": 1452
+    }
+  ]
+}
